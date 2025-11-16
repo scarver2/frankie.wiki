@@ -1,4 +1,4 @@
-Directory Structure
+Sinatra Directory Structure
 
 <table>
   <thead>
