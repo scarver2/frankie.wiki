@@ -1,0 +1,1 @@
+[Frankie](https://github.com/scarver2/frankie) - the definitive Sinatra boilerplate repo by [Stan Carver II](https://scarver2.github.io)
