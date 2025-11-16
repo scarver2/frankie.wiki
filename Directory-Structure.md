@@ -29,3 +29,5 @@ Directory Structure
     </tr>
   </tbody>
 </table>
+
+Nick Charlton has written an excellent article on [Structuring Sinatra Applications](https://nickcharlton.net/posts/structuring-sinatra-applications.html).
