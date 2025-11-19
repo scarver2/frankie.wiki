@@ -5,7 +5,7 @@
 This single source file demonstrates the least amount of coding needed for an operational Sinatra web application with only four lines of code.
 
 ## Documentation of Usage
-View Frankie's [USAGE.md](https://github.com/scarver2/frankie/blob/rudimentary/USAGE.md) file for instructions.
+View [Frankie's Rudimentary USAGE](https://github.com/scarver2/frankie/blob/rudimentary/USAGE.md) file for instructions.
 
 ## Explanation of Source Code
 
