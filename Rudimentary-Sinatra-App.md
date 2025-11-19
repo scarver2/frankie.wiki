@@ -19,6 +19,6 @@ get '/' do
 end
 ```
 
-## Note to NOOBs
+## Note to Sinatra and Ruby NOOBs
 
-Seasoned Rubyists will add a string literal and a shell execution header, plus a Gemfile, a process runner, a linter, and a test suite to the folder. Review Frankie's other branches for more linguistic-styling, complexity, and robustness.
+The source code in this branch is a good entryway to web development with Ruby. Seasoned Rubyists will add a string literal and a shell execution header, plus a Gemfile, a process runner, a linter, and a test suite. Review Frankie's other branches for more linguistic-styling, complexity, and robustness.
