@@ -7,7 +7,7 @@ This single source file demonstrates the least amount of coding needed for an op
 ## Documentation of Usage
 View Frankie's [USAGE.md](https://github.com/scarver2/frankie/blob/rudimentary/USAGE.md) file for instructions.
 
-## Explanation of Code
+## Explanation of Source Code
 
 This line will include Sinatra's <abbr title="Domain-Specific Language">DSL</abbr> . It exposes methods documented in [Sinatra's Base Class API](https://rubydoc.info/gems/sinatra/Sinatra/Base).
 ```ruby
