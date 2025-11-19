@@ -21,4 +21,4 @@ end
 
 ## Note to NOOBs
 
-Seasoned Rubyist will add a string literal and a shell execution header plus a Gemfile to the folder. Review Frankie's other branches for more linguistic-styling and complexity.
+Seasoned Rubyists will add a string literal and a shell execution header, plus a Gemfile, a process runner, a linter, and a test suite to the folder. Review Frankie's other branches for more linguistic-styling, complexity, and robustness.
