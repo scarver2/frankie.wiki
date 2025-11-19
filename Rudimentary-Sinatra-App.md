@@ -4,7 +4,7 @@
 
 This app demonstrates the least amount of coding for an operational Sinatra web application in a single-file with four lines of code.
 
-branch/USAGE.md
+[USAGE.md](https://github.com/scarver2/frankie/blob/rudimentary/USAGE.md)
 
 ## How it Works
 
