@@ -1,5 +1,3 @@
-# Advanced Sinatra App
-
         ├─ app
         ├─ lib
         ├─ spec
