@@ -1,5 +1,3 @@
-# Basic Sinatra App
-
         ├─ app.rb
         ├─ config.ru
         └─ Gemfile
