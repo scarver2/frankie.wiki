@@ -1,5 +1,3 @@
-# Rudimentary Sinatra App
-
         └─ app.rb
 
 This single source file demonstrates the least amount of coding needed for an operational Sinatra web application with only four lines of code.
