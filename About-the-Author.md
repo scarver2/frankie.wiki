@@ -1,0 +1,3 @@
+Stan Carver II has been developing Ruby applications for over 20 years. He dumped his Windows Visual Studio "training wheels" and fully embraced open-source. While most of his web applications are developed in Ruby on Rails, Sinatra is his fallback tool for single-purpose applications, developing microsites, or mocking up a rapid prototype microservice before recoding it in a more sophisticated, lower-level language like NodeJS, Elixir, Zig, Go, C or Rust. In an interview, Stan was quoted as saying, "Ruby allows me to focus on my ideas and goals instead of spending my time attempting to satisfy syntax-laden, computer-sciencey languages."
+
+https://scarver2.gitpages.io
