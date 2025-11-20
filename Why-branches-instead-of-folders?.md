@@ -1,5 +1,3 @@
-# Why branches instead of folders?
-
 I debated with myself about the structure of this project. So many boilerplate repositories follow two delivery models.
 
 1) Deliver a completely finished out, heavily-laden architecture, with feature-rich files for every batteries-included scenario. The end result is many files and lines of source code that a developer has to drudge through, cherrypicking relevant bits, and the recreating a new slimmed-down version. This requires a developer to become fully-immersed in the entire codebase and likely some time just to debug obscure references and syntax errors.
