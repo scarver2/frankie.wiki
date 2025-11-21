@@ -1,21 +1,33 @@
+## Programming Language
+* [Ruby](https://www.ruby-lang.org) an easy programming language with superpowers
+
 ## Ruby Gems
 
-* [Capybara](http://teamcapybara.github.io/capybara)
-* [capybara-screenshot](https://github.com/mattheworiordan/capybara-screenshot)
-* [Cuba](https://cuba.is)
-* [Database Cleaner](https://github.com/DatabaseCleaner/database_cleaner)
-* [Foreman](https://ddollar.github.io/foreman)
+### Framework
+* [Sinatra](https://sinatrarb.com) a nimble web technology for rapid development without a PhD requirement
+
+### Databases
+sequel
+
+### Developer Tools
 * [Guard](https://guard.github.io/guard/) for hands-free linting & testing in development
 * [Guard::Bundler](https://github.com/guard/guard-bundler)
 * [Guard::Foreman](https://github.com/j3rn/guard-foreman)
 * [guard-rubocop](https://github.com/rubocop/guard-rubocop)
+* [Foreman](https://ddollar.github.io/foreman)
+
+### Rack Web Servers
+* [Cuba](https://cuba.is)
 * [Rackup](https://github.com/rack/rackup) serving Rack application daily
+
+### Test Suite
+* [Capybara](http://teamcapybara.github.io/capybara)
+* [capybara-screenshot](https://github.com/mattheworiordan/capybara-screenshot)
+* [Database Cleaner](https://github.com/DatabaseCleaner/database_cleaner)
 * [RSpec](https://rspec.info) a test suite for reliable, error-free applications
 * [rspec-html-matchers](https://github.com/kucaahbe/rspec-html-matchers)
 * [Rubocop](https://rubocop.org) elegantly-written code every time
-* [Ruby](https://www.ruby-lang.org) an easy programming language with superpowers
 * [SimpleCov](https://github.com/simplecov-ruby/simplecov) reveals any missed bits while testing. (Covers bytes and lines of code too!)
-* [Sinatra](https://sinatrarb.com) a nimble web technology for rapid development without a PhD requirement
 * [VCR](https://benoittgt.github.io/vcr)
 
 ## Databases
@@ -44,13 +56,11 @@
 ### Frameworks
 * angular
 * htmx
+* next
+* nuxt
 * react
 * svelte
 * vue
-
-### Ecosystem
-* next
-* nuxt
 
 ### Compilers
 
@@ -61,9 +71,10 @@
 ### Linters
 * eslint
 
-Queues and 
+Caches, Queues and Streams
 
 * Kafka
+* Memcache
 * Redis
 
 ## Templating
