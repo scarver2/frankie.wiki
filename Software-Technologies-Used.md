@@ -1,11 +1,14 @@
 ## Ruby Gems
 
 * [Capybara](http://teamcapybara.github.io/capybara)
+* [capybara-screenshot](https://github.com/mattheworiordan/capybara-screenshot)
 * [Cuba](https://cuba.is)
 * [Database Cleaner](https://github.com/DatabaseCleaner/database_cleaner)
 * [Foreman](https://ddollar.github.io/foreman)
 * [Guard](https://guard.github.io/guard/) for hands-free linting & testing in development
 * [Guard::Bundler](https://github.com/guard/guard-bundler)
+* [Guard::Foreman](https://github.com/j3rn/guard-foreman)
+* [guard-rubocop](https://github.com/rubocop/guard-rubocop)
 * [Rackup](https://github.com/rack/rackup) serving Rack application daily
 * [RSpec](https://rspec.info) a test suite for reliable, error-free applications
 * [rspec-html-matchers](https://github.com/kucaahbe/rspec-html-matchers)
@@ -70,6 +73,12 @@ Queues and
 
 ## DevOps
 
+* Docker
+* GitHub Workflow
+* Kamal
+* Kubernetes
+
+## HTTP
 * SSE
 * Streaming
 * Web Sockets
