@@ -10,15 +10,21 @@
 sequel
 
 ### Developer Tools
+#### Automation
 * [Guard](https://guard.github.io/guard/) for hands-free linting & testing in development
 * [Guard::Bundler](https://github.com/guard/guard-bundler)
 * [Guard::Foreman](https://github.com/j3rn/guard-foreman)
 * [guard-rubocop](https://github.com/rubocop/guard-rubocop)
 * [Foreman](https://ddollar.github.io/foreman)
+#### Debugging
+pry
 
 ### Rack Web Servers
 * [Cuba](https://cuba.is)
-* [Rackup](https://github.com/rack/rackup) serving Rack application daily
+* [Rackup](https://github.com/rack/rackup) serving Rack applications daily
+* Mongrel *obsolete*
+* Unicorn
+* Reel  *unmaintained*
 
 ### Test Suite
 * [Capybara](http://teamcapybara.github.io/capybara)
@@ -43,8 +49,14 @@ sequel
 * [PostgreSQL](https://www.postgresql.org)
 * [SQLite](https://sqlite.org/index.html)
 
-## JavaScript
-### Package Managers
+## Assets Pipeline
+### CSS
+* Tailwind CSS
+
+### Images
+
+### JavaScript
+#### Package Managers
 * esbuild
 * parcel
 * roll up
@@ -53,7 +65,7 @@ sequel
 * vite
 * webpack
 
-### Frameworks
+#### Frameworks
 * angular
 * htmx
 * next
@@ -62,30 +74,33 @@ sequel
 * svelte
 * vue
 
-### Compilers
-
+#### Compilers
 * CoffeeScript
 * Elm
 * TypeScript
 
-### Linters
+#### Linters
 * eslint
 
-Caches, Queues and Streams
-
+## Caches, Queues and Streams
 * Kafka
 * Memcache
 * Redis
 
-## Templating
-
-* CSV
+## HTML Templating
 * [ERB](https://github.com/ruby/erb)
+mustache
+
+## Exportable File Formats
+* CSV
+* PDF
+* XLS
 * XLSX
+* XML
 
 ## DevOps
-
 * Docker
+* feature flipper
 * GitHub Workflow
 * Kamal
 * Kubernetes
