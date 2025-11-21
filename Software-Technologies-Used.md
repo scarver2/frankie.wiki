@@ -69,6 +69,7 @@ Queues and
 ## Templating
 
 * CSV
+* [ERB](https://github.com/ruby/erb)
 * XLSX
 
 ## DevOps
