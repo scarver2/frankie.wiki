@@ -45,21 +45,56 @@ Developers prefer to include their common page HTML markup like headers, footers
 
 The `__END__`, `@@ layout`, and `@@ index` can be removed from the app code.
 
-## Rack
+## Rackup
 
-Eventually, Sinatra applications will need to be deployed to a web server for others to access. Using the Rackup gem with the Sinatra base class gives a web application a standardized entry point. 
+Eventually, Sinatra applications will need to be deployed to a web server for others to access. Using the [Rackup](https://github.com/rack/rackup) gem with the Sinatra base class gives a web application a standardized entry point. 
 
-`config.ru` is a Rack configuration file (ru stands for "rackup"). Rack provides a minimal interface between web servers that support Ruby and Ruby frameworks. It's like a Ruby implementation of a CGI which offers a standard protocol for web servers to execute programs.
+`config.ru` is a Rack configuration file. The `.ru` extension stands for *rackup*. It is a standard Ruby file with a single purpose of bootstrapping our web application. `bundle exec rackup` will execute the configuration file.
+
+Basic branch requires a change to the `app.rb` file. Since the bootstrap code is moved to `config.ru`, Frankie needs to expose Sinatra's DSL to Rack. Two changes are needed to adapt to the new environment. 
+
+1) Remove the `require 'sinatra'` include.
+2) Wrap the app code with Sinatra's base class.
+
+```ruby
+class App < Sinatra::Base
+  get '/' do
+    erb :index
+  end
+end
+```
+
+Since `config.ru` is a bootstrap, it seems like a good place to make Frankie aware of Sinatra. We also need to tell Frankie where to find the web application source code.
+
+```ruby
+require: 'sinatra/base'
+require 'app'
+```
+
 
 ## Bundling Ruby Gems
 
-The Rudimentary USAGE file had the developer manually install the Ruby Gems into the global gemset. The developer and the hosting server have no knowledge of the Ruby Gem dependencies. Using Ruby's package manager, `Bundler`, a developer can install all of the application's dependencies. `Gemfile`
+The Rudimentary USAGE file had the developer manually install the Ruby Gems into the global gemset. The developer and the hosting server have no knowledge of the Ruby Gem dependencies. This is not desirable because the gem versions installed will vary overtime due to upgrades. This technique can introduce anomalies and breakages. 
 
-This is not desirable because the gem versions installed will vary overtime due to upgrades. This technique can introduce anomalies and breakages. 
+Using Ruby's package manager, `Bundler`, a developer can install all of the application's dependencies consistently using the same version. Instead of installing gems manually from the shell, Basic branch moves this to a`Gemfile`.
 
-`bundle install` will create a `Gemfile.lock` file. This will enforce the same version of each Ruby Gem in subsequent installations.
+```ruby
+puma
+rackup
+sinatra
+```
+
+`bundle install` will create a `Gemfile.lock` file that specifies the specific version of each gem used by the Ruby application. This will enforce the same version of each Ruby Gem in subsequent installations.
+
 
 basic branch
 
 TODO: Describe each file and why app.rb changed in Wiki.
 
+## Developer Notes & Further Reading
+
+In your research of Sinatra, you will find multiple of variations of `config.ru` and `app.rb`. The techniques in this repo are designed for consistency throughout the successive branches. It would be acceptable to include the `require: 'sinatra/base'` in the `app.rb` file so it's clear what the Sinatra dependency is.
+
+[The Rack repo](https://github.com/rack/rack)
+Stack Overflow has good commentary [What is this file config.ru, and what is it for?](https://stackoverflow.com/questions/55072891/what-is-this-file-config-ru-and-what-is-it-for
+Heroku has an article for [Deploying Rack-based Apps](https://devcenter.heroku.com/articles/rack)
