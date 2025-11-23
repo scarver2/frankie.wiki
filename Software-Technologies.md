@@ -16,6 +16,7 @@ sequel
 * [Guard::Foreman](https://github.com/j3rn/guard-foreman)
 * [guard-rubocop](https://github.com/rubocop/guard-rubocop)
 * [Foreman](https://ddollar.github.io/foreman)
+
 #### Debugging
 pry
 
@@ -23,8 +24,11 @@ pry
 * [Cuba](https://cuba.is)
 * [Rackup](https://github.com/rack/rackup) serving Rack applications daily
 * Mongrel *obsolete*
-* Unicorn
+* [Pitchfork](https://github.com/Shopify/pitchfork)
+* Puma
 * Reel  *unmaintained*
+* Unicorn
+* Webrick
 
 ### Test Suite
 * [Capybara](http://teamcapybara.github.io/capybara)
