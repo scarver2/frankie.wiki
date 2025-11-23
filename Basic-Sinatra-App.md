@@ -71,7 +71,6 @@ require: 'sinatra/base'
 require 'app'
 ```
 
-
 ## Bundling Ruby Gems
 
 The Rudimentary USAGE file had the developer manually install the Ruby Gems into the global gemset. The developer and the hosting server have no knowledge of the Ruby Gem dependencies. This is not desirable because the gem versions installed will vary overtime due to upgrades. This technique can introduce anomalies and breakages. 
@@ -86,14 +85,36 @@ sinatra
 
 `bundle install` will create a `Gemfile.lock` file that specifies the specific version of each gem used by the Ruby application. This will enforce the same version of each Ruby Gem in subsequent installations.
 
+## Start the Rack Server
 
-basic branch
+```bash
+bundle exec rackup
+```
 
-TODO: Describe each file and why app.rb changed in Wiki.
+The Rack application will start.
+
+```bash
+Puma starting in single mode...
+* Puma version: 7.0.4 ("Romantic Warrior")
+* Ruby version: ruby 3.4.4 (2025-05-14 revision a38531fd3f) +PRISM [x86_64-darwin24]
+*  Min threads: 0
+*  Max threads: 5
+*  Environment: development
+*          PID: 6640
+* Listening on http://127.0.0.1:9292
+* Listening on http://[::1]:9292
+Use Ctrl-C to stop
+```
+
+Visit `http://localhost:9292` to confirm "Hello World" still appears.
+
+Congratulations! Frankie is now officially a Rack-based application.
 
 ## Developer Notes & Further Reading
 
 In your research of Sinatra, you will find multiple of variations of `config.ru` and `app.rb`. The techniques in this repo are designed for consistency throughout the successive branches. It would be acceptable to include the `require: 'sinatra/base'` in the `app.rb` file so it's clear what the Sinatra dependency is.
+
+There are many Sinatra applications operating today with just this code alone. Successive branches of this will demonstrate website and API. The Advanced branches will demonstrate scalable Sinatra websites and microservices.
 
 [The Rack repo](https://github.com/rack/rack)
 Stack Overflow has good commentary [What is this file config.ru, and what is it for?](https://stackoverflow.com/questions/55072891/what-is-this-file-config-ru-and-what-is-it-for
