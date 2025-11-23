@@ -1,5 +1,7 @@
 *refer to [Rudimentary-Sinatra-App](https://github.com/scarver2/frankie/wiki/Rudimentary-Sinatra-App) for full documentation*
 
+## Explanation of Source Code
+
 Line 4 implements Ruby's built-in templating language [ERB](https://github.com/ruby/erb). The output of the ```erb``` method will be sent to the browser.
 
 ```ruby
@@ -8,7 +10,7 @@ get '/' do
 end
 ```
 
-Line 7 tells the Ruby compiler this is the end of executable code. Any information in the file after this directive should be considered as a ```DATA``` block.
+Line 7 tells the Ruby compiler this is the end of executable code. Any information in the file after this directive should be considered a ```DATA``` block.
 
 ```ruby
 __END__
