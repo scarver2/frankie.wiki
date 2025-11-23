@@ -75,12 +75,14 @@ require 'app'
 
 The Rudimentary USAGE file had the developer manually install the Ruby Gems into the global gemset. The developer and the hosting server have no knowledge of the Ruby Gem dependencies. This is not desirable because the gem versions installed will vary overtime due to upgrades. This technique can introduce anomalies and breakages. 
 
-Using Ruby's package manager, `Bundler`, a developer can install all of the application's dependencies consistently using the same version. Instead of installing gems manually from the shell, Basic branch moves this to a`Gemfile`.
+Using Ruby's package manager, `Bundler`, a developer can install all of the application's dependencies consistently using the same version. Instead of installing gems manually from the shell, Basic branch moves this to a`Gemfile`. The `Gemfile` also tells `Bundler` where to find the Ruby gems.
 
 ```ruby
-puma
-rackup
-sinatra
+source 'https://rubygems.org'
+
+gem 'puma'
+gem 'rackup'
+gem 'sinatra'
 ```
 
 `bundle install` will create a `Gemfile.lock` file that specifies the specific version of each gem used by the Ruby application. This will enforce the same version of each Ruby Gem in subsequent installations.
