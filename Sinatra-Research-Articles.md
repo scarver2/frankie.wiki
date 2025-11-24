@@ -3,6 +3,14 @@ Additional reading on your quest for Sinatra knowledge.
 
 ## API
 
+## Hosting
+
+### AWS
+
+#### Lambdas
+*Watch your expenditure. Ruby uses system resources and incurs startup time. You might consider another programming language for lamdas*
+* https://github.com/aws-samples/serverless-sinatra-sample
+* https://blog.eq8.eu/article/sinatra-on-aws-lambda.html
 
 ## CI/CD
 
