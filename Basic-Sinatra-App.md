@@ -64,11 +64,13 @@ class App < Sinatra::Base
 end
 ```
 
-Since `config.ru` is a bootstrap, it seems like a good place to make Frankie aware of Sinatra. We also need to tell Frankie where to find the web application source code.
+Since `config.ru` is a bootstrap, it seems like a good place to make Frankie aware of Sinatra. We also need to tell Frankie where to find the web application source code using a `require_relative`, meaning *relative* to the file location of `config.ru`. Lastly, we tell Rack to point traffic to the entry point class called `App`. 
 
 ```ruby
-require: 'sinatra/base'
-require 'app'
+require 'sinatra/base'
+require_relative 'app'
+
+run App
 ```
 
 ## Bundling Ruby Gems
