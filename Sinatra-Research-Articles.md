@@ -29,6 +29,20 @@ end
 * XML
 * YAML https://ssojet.com/serialize-and-deserialize/serialize-and-deserialize-yaml-in-sinatra/
 
+## Gemfile 
+
+Prior to `rubygems` version 2.4.19
+```ruby
+ruby File.read(".ruby-version").strip
+```
+
+After `rubygems` version 2.4.19
+```ruby
+ruby file: ".ruby-version"
+```
+https://andycroll.com/ruby/read-ruby-version-in-your-gemfile/
+
+
 ## Sinatra Internals
 
 ### Override Defaults
