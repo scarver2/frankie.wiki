@@ -12,6 +12,10 @@ Additional reading on your quest for Sinatra knowledge.
 * https://github.com/aws-samples/serverless-sinatra-sample
 * https://blog.eq8.eu/article/sinatra-on-aws-lambda.html
 
+### Digital Ocean
+
+### VULTR
+
 ## CI/CD
 
 Health Check Endpoint
