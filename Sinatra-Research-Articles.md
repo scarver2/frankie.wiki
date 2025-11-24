@@ -54,7 +54,6 @@ ruby file: ".ruby-version"
 ```
 https://andycroll.com/ruby/read-ruby-version-in-your-gemfile/
 
-
 ## Sinatra Internals
 
 ### Override Defaults
@@ -70,3 +69,12 @@ https://andycroll.com/ruby/read-ruby-version-in-your-gemfile/
     set :views, Proc.new { File.join(root, 'app', 'views') }
   end
 ```
+
+## Testing
+
+* Cucumber https://larry-price.com/blog/2013/01/19/testing-a-sinatra-app-with-capybara/
+* Capybara https://www.zilverline.com/blog/end-to-end-tests-ruby-using-sinatra-rspec-capybara-selenium
+* Faker https://gist.github.com/juliocesar/639636
+* JavaScript https://larry-price.com/blog/2014/08/05/javascript-testing-with-capybara-and-cucumber/
+* MiniTest http://blog.simontaranto.com/post/2013-10-18-testing-sinatra-apps-with-capybara-and-minitest.html/
+* RSpec https://backend.turing.edu/module2/lessons/feature_testing_in_rspec_for_a_sinatra_app
