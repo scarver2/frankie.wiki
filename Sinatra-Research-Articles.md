@@ -22,7 +22,7 @@ Health Check Endpoint
 ```ruby
   get "/healthz" do
     status 200
-    "ok"
+    "OK"
   end
 ```
 Kamal https://thelazybison.com/blog/automating-deployments-blog/
