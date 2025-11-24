@@ -54,6 +54,17 @@ ruby file: ".ruby-version"
 ```
 https://andycroll.com/ruby/read-ruby-version-in-your-gemfile/
 
+## Sinatra Beginner
+
+* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt1.html
+* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt2.html
+* https://lortza.github.io/2024/12/10/sinatra-from-scratch-pt3.html
+* and, [Frankie](https://github.com/scarver2/frankie), of course :)
+
+## Sinatra Other Boilerplates
+
+* https://github.com/eltonsantos/basic-sinatra
+
 ## Sinatra Internals
 
 ### Override Defaults
