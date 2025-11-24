@@ -17,19 +17,29 @@ Kamal https://thelazybison.com/blog/automating-deployments-blog/
 
 ## Override Defaults
 
-Change views location https://stackoverflow.com/a/69030126
+* Change `public` folder location https://stackoverflow.com/questions/2437390/serving-static-files-with-sinatra
+  alternatively use Rack::Static https://stackoverflow.com/a/52511625/307308
+* Change `views` folder location https://stackoverflow.com/a/69030126
+
 ```ruby
   configure do
-    set :root,  File.dirname(__FILE__)
+    set :root, File.dirname(__FILE__)
+    set :public_folder, Proc.new { File.join(root, 'public') }
     set :views, Proc.new { File.join(root, 'app', 'views') }
   end
 ```
 
-
 ## Exportable File Formats
 
-CSV
-JSON
-XML
-YAML https://ssojet.com/serialize-and-deserialize/serialize-and-deserialize-yaml-in-sinatra/
+```ruby
+get '/.xml' do
+  content_type 'application/xml'
+  user.to_xml
+end
+```
+
+* CSV
+* JSON
+* XML
+* YAML https://ssojet.com/serialize-and-deserialize/serialize-and-deserialize-yaml-in-sinatra/
 
