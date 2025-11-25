@@ -1,5 +1,15 @@
 *Frankie's Compendium of Sinatra Knowledge*
 
+## Getting Started with Sinatra
+
+* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt1.html
+* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt2.html
+* https://lortza.github.io/2024/12/10/sinatra-from-scratch-pt3.html
+* [How to Build a Sinatra Web App](https://jcguest.github.io/how_to_build_a_sinatra_web_app)
+* [Build a Sinatra MVC Framework](https://www.sitepoint.com/build-a-sinatra-mvc-framework/)
+* [Explore Sinatra and its Potential for Building Performant Web Apps](https://medium.com/simform-engineering/explore-sinatra-and-its-potential-for-building-web-apps-8463a2db0a0b)
+* [Setting the backstage: Rack and Sinatra](https://blog.codeminer42.com/setting-the-backstage-rack-and-sinatra/)
+* https://nickcharlton.net/posts/structuring-sinatra-applications.html
 
 ## API
 * [Creating an API with Sinatra: A Comprehensive Guide](https://www.linkedin.com/pulse/creating-api-sinatra-comprehensive-guide-germ%C3%A1n-silva-0ajxf/)
@@ -101,17 +111,6 @@ After `rubygems` version 2.4.19
 ruby file: ".ruby-version"
 ```
 https://andycroll.com/ruby/read-ruby-version-in-your-gemfile/
-
-## Sinatra Beginner
-
-* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt1.html
-* https://lortza.github.io/2024/10/27/sinatra-from-scratch-pt2.html
-* https://lortza.github.io/2024/12/10/sinatra-from-scratch-pt3.html
-* [How to Build a Sinatra Web App](https://jcguest.github.io/how_to_build_a_sinatra_web_app)
-* [Build a Sinatra MVC Framework](https://www.sitepoint.com/build-a-sinatra-mvc-framework/)
-* [Explore Sinatra and its Potential for Building Performant Web Apps](https://medium.com/simform-engineering/explore-sinatra-and-its-potential-for-building-web-apps-8463a2db0a0b)
-* https://nickcharlton.net/posts/structuring-sinatra-applications.html
-* [Setting the backstage: Rack and Sinatra](https://blog.codeminer42.com/setting-the-backstage-rack-and-sinatra/)
 
 ## Other Sinatra Boilerplates
 
