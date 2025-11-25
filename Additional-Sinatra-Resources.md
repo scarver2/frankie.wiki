@@ -15,6 +15,7 @@
 * [Creating an API with Sinatra: A Comprehensive Guide](https://www.linkedin.com/pulse/creating-api-sinatra-comprehensive-guide-germ%C3%A1n-silva-0ajxf/)
 
 ## App Generators
+* [quik](https://github.com/quikstart/sinatra-starter-template)
 * [snfn](https://github.com/zachpendleton/snfn)
 * [Hazel](https://github.com/c7/hazel)
 * [Corneal](https://github.com/thebrianemory/corneal)
