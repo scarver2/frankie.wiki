@@ -15,9 +15,10 @@
 * [Creating an API with Sinatra: A Comprehensive Guide](https://www.linkedin.com/pulse/creating-api-sinatra-comprehensive-guide-germ%C3%A1n-silva-0ajxf/)
 
 ## App Generators
-[snfn](https://github.com/zachpendleton/snfn)
-[Hazel](https://github.com/c7/hazel)
-[Corneal](https://github.com/thebrianemory/corneal
+* [snfn](https://github.com/zachpendleton/snfn)
+* [Hazel](https://github.com/c7/hazel)
+* [Corneal](https://github.com/thebrianemory/corneal)
+* [blue-eyes](https://github.com/bennyfactor/blue-eyes)
 
 ## Asset Pipeline
 ### JavaScript
